@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/earthquake-visualizer/static/css/main.2e662a65.css",
+    "main.js": "/earthquake-visualizer/static/js/main.d2e80416.js",
+    "index.html": "/earthquake-visualizer/index.html",
+    "main.2e662a65.css.map": "/earthquake-visualizer/static/css/main.2e662a65.css.map",
+    "main.d2e80416.js.map": "/earthquake-visualizer/static/js/main.d2e80416.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.2e662a65.css",
+    "static/js/main.d2e80416.js"
+  ]
+}
